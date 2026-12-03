@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "metawka",
-  "seed": "#FF5CA8",
+  "seed": "#BDF2FF",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -19,11 +19,11 @@
   ],
   "hidden": [],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "haiii, i'm",
     "name": "",
-    "subtitle": "Developer, some kinda web and UI designer.\nSometimes few small Windows utilities.",
+    "subtitle": "developer, some kinda web and ui designer.\na few community works, utils and more-e-e",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "sunny",
     "chips": [
       {
         "icon": "brand:typescript",
@@ -44,19 +44,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "16 yo. developer"
-      },
-      {
-        "icon": "code",
-        "label": "Mostly frontend, a bit of backend"
+        "label": "sixteen years old dev"
       },
       {
         "icon": "palette",
-        "label": "Web, frontend and UI design"
+        "label": "web, frontend and a bit of ui design"
       },
       {
         "icon": "desktop_windows",
-        "label": "Sometimes few small Windows utilities."
+        "label": "sometimes a few windows utils, another forks creator"
       }
     ]
   },
@@ -121,7 +117,30 @@
       "Win-Activity-Tracker",
       "711zip"
     ],
-    "overrides": {},
+    "overrides": {
+      "exDesktop": {
+        "icon": "brand:telegram",
+        "shape": "soft"
+      },
+      "expressive-profile": {
+        "shape": "soft"
+      },
+      "yandex-music-rpc": {
+        "shape": "soft"
+      },
+      "SuperDictate-win": {
+        "shape": "soft",
+        "icon": "sound_detection_loud_sound"
+      },
+      "Win-Activity-Tracker": {
+        "icon": "query_stats",
+        "shape": "soft"
+      },
+      "711zip": {
+        "icon": "brand:7zip",
+        "shape": "soft"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -159,7 +178,8 @@
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true
+    "card": true,
+    "shape": "soft"
   },
   "buttons": {
     "items": [
