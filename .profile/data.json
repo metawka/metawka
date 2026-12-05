@@ -1,13 +1,13 @@
 {
- "key": "4603ab5c",
- "stars": 281,
- "contributions": 809,
+ "key": "6475ce61",
+ "stars": 282,
+ "contributions": 814,
  "repos": 11,
  "followers": 53,
  "languages": [
   [
    "C++",
-   41894900
+   44476422
   ],
   [
    "JavaScript",
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   1427074
+   1797129
   ],
   [
    "CSS",
@@ -23,11 +23,11 @@
   ],
   [
    "Objective-C++",
-   279293
+   315548
   ],
   [
    "CMake",
-   250766
+   306525
   ],
   [
    "C#",
@@ -141,15 +141,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 5,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 38,
-  "longest": 38
+  "current": 39,
+  "longest": 39
  },
  "pins": [
   {
@@ -157,7 +157,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
    "fork": false,
-   "stars": 95,
+   "stars": 96,
    "language": "C++",
    "topics": [
     "telegram",
@@ -266,7 +266,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
    "fork": false,
-   "stars": 95,
+   "stars": 96,
    "language": "C++",
    "topics": [
     "telegram",
