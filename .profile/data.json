@@ -1,9 +1,9 @@
 {
- "key": "30210fb5",
- "stars": 290,
+ "key": "6d9d4f11",
+ "stars": 293,
  "contributions": 828,
  "repos": 11,
- "followers": 54,
+ "followers": 55,
  "languages": [
   [
    "C++",
@@ -137,7 +137,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
    "fork": false,
-   "stars": 101,
+   "stars": 102,
    "language": "C++",
    "topics": [
     "telegram",
@@ -150,7 +150,7 @@
    "url": "https://github.com/metawka/expressive-profile",
    "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
    "fork": false,
-   "stars": 172,
+   "stars": 174,
    "language": "JavaScript",
    "topics": [
     "github-actions",
@@ -230,7 +230,7 @@
    "url": "https://github.com/metawka/expressive-profile",
    "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
    "fork": false,
-   "stars": 172,
+   "stars": 174,
    "language": "JavaScript",
    "topics": [
     "github-actions",
@@ -246,7 +246,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
    "fork": false,
-   "stars": 101,
+   "stars": 102,
    "language": "C++",
    "topics": [
     "telegram",
