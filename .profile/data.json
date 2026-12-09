@@ -1,13 +1,13 @@
 {
- "key": "fe573817",
+ "key": "39d8d436",
  "stars": 296,
- "contributions": 831,
+ "contributions": 887,
  "repos": 11,
  "followers": 55,
  "languages": [
   [
    "C++",
-   45795228
+   45798575
   ],
   [
    "JavaScript",
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   1861303
+   1861412
   ],
   [
    "CSS",
@@ -27,7 +27,7 @@
   ],
   [
    "CMake",
-   315133
+   314761
   ],
   [
    "C#",
@@ -121,19 +121,23 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 4,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 55,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 42,
-  "longest": 42
+  "current": 43,
+  "longest": 43
  },
  "pins": [
   {
@@ -163,68 +167,6 @@
     "material-you",
     "profile-readme",
     "readme-generator"
-   ]
-  },
-  {
-   "name": "yandex-music-rpc",
-   "url": "https://github.com/metawka/yandex-music-rpc",
-   "text": "Discord Rich Presence для десктопной Яндекс Музыки. Нативный, без патча клиента",
-   "fork": false,
-   "stars": 2,
-   "language": "Rust",
-   "topics": [
-    "discord-rich-presence",
-    "discord-rpc",
-    "rust",
-    "windows",
-    "yandex-music"
-   ]
-  },
-  {
-   "name": "SuperDictate-win",
-   "url": "https://github.com/metawka/SuperDictate-win",
-   "text": "Fast, private, local dictation for Windows.",
-   "fork": true,
-   "stars": 1,
-   "language": "Python",
-   "topics": [
-    "dictation",
-    "speech-to-text",
-    "windows"
-   ]
-  },
-  {
-   "name": "Win-Activity-Tracker",
-   "url": "https://github.com/metawka/Win-Activity-Tracker",
-   "text": "Local screen time tracker for Windows with a Task Manager style dashboard. No account, no telemetry.",
-   "fork": false,
-   "stars": 3,
-   "language": "C#",
-   "topics": [
-    "activity-tracker",
-    "csharp",
-    "dotnet",
-    "productivity",
-    "screen-time",
-    "time-tracker",
-    "windows",
-    "winui3"
-   ]
-  },
-  {
-   "name": "tg-bot-ultra-skill",
-   "url": "https://github.com/metawka/tg-bot-ultra-skill",
-   "text": "Claude Code skill for building Telegram bots on Bot API 10.x rich messages, with a BotFather MCP server",
-   "fork": false,
-   "stars": 4,
-   "language": "Python",
-   "topics": [
-    "ai",
-    "claude-code",
-    "mcp",
-    "skill",
-    "telegram",
-    "telegram-bots"
    ]
   }
  ],
@@ -353,7 +295,7 @@
    "url": "https://github.com/metawka/SuperDictate-win",
    "text": "Fast, private, local dictation for Windows.",
    "fork": true,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": [
     "dictation",
