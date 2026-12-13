@@ -1,7 +1,7 @@
 {
- "key": "b0721607",
- "stars": 306,
- "contributions": 1004,
+ "key": "a73d1807",
+ "stars": 308,
+ "contributions": 1005,
  "repos": 11,
  "followers": 55,
  "languages": [
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 21,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 8,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 4,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 10,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -157,7 +133,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
    "fork": false,
-   "stars": 111,
+   "stars": 112,
    "language": "C++",
    "topics": [
     "telegram",
@@ -172,7 +148,7 @@
    "url": "https://github.com/metawka/expressive-profile",
    "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
    "fork": false,
-   "stars": 178,
+   "stars": 179,
    "language": "JavaScript",
    "topics": [
     "github-actions",
@@ -190,7 +166,7 @@
    "url": "https://github.com/metawka/expressive-profile",
    "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
    "fork": false,
-   "stars": 178,
+   "stars": 179,
    "language": "JavaScript",
    "topics": [
     "github-actions",
@@ -206,7 +182,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
    "fork": false,
-   "stars": 111,
+   "stars": 112,
    "language": "C++",
    "topics": [
     "telegram",
