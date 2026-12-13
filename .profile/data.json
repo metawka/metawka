@@ -1,9 +1,9 @@
 {
- "key": "a73d1807",
- "stars": 308,
- "contributions": 1005,
+ "key": "6efd8128",
+ "stars": 311,
+ "contributions": 1038,
  "repos": 11,
- "followers": 55,
+ "followers": 56,
  "languages": [
   [
    "C++",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 32,
     "day": 13,
     "today": true
    },
@@ -124,16 +124,16 @@
   ]
  ],
  "streak": {
-  "current": 46,
-  "longest": 46
+  "current": 47,
+  "longest": 47
  },
  "pins": [
   {
    "name": "exDesktop",
    "url": "https://github.com/metawka/exDesktop",
-   "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
+   "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизации, Material Design 3, совместимой системой плагинов, функциями AyuGram и многими другими функциями.",
    "fork": false,
-   "stars": 112,
+   "stars": 113,
    "language": "C++",
    "topics": [
     "telegram",
@@ -148,7 +148,7 @@
    "url": "https://github.com/metawka/expressive-profile",
    "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
    "fork": false,
-   "stars": 179,
+   "stars": 181,
    "language": "JavaScript",
    "topics": [
     "github-actions",
@@ -166,7 +166,7 @@
    "url": "https://github.com/metawka/expressive-profile",
    "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
    "fork": false,
-   "stars": 179,
+   "stars": 181,
    "language": "JavaScript",
    "topics": [
     "github-actions",
@@ -180,9 +180,9 @@
   {
    "name": "exDesktop",
    "url": "https://github.com/metawka/exDesktop",
-   "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизация, Material Expressive дизайном, лентой каналов, функциями AyuGram и плагинами.",
+   "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизации, Material Design 3, совместимой системой плагинов, функциями AyuGram и многими другими функциями.",
    "fork": false,
-   "stars": 112,
+   "stars": 113,
    "language": "C++",
    "topics": [
     "telegram",
