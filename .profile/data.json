@@ -1,21 +1,21 @@
 {
- "key": "7a14f2",
- "stars": 330,
- "contributions": 1101,
+ "key": "61f5954f",
+ "stars": 332,
+ "contributions": 1107,
  "repos": 11,
  "followers": 60,
  "languages": [
   [
    "C++",
-   45893226
+   46629764
+  ],
+  [
+   "Python",
+   2207424
   ],
   [
    "JavaScript",
    2059825
-  ],
-  [
-   "Python",
-   1861976
   ],
   [
    "CSS",
@@ -23,11 +23,11 @@
   ],
   [
    "Objective-C++",
-   325748
+   372790
   ],
   [
    "CMake",
-   314843
+   322386
   ],
   [
    "C#",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 9,
     "day": 19,
     "today": true
    }
@@ -221,7 +221,7 @@
    "url": "https://github.com/metawka/tg-bot-ultra-skill",
    "text": "Claude Code skill for building Telegram bots on Bot API 10.x rich messages, with a BotFather MCP server",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "Python",
    "topics": [
     "ai",
@@ -240,6 +240,20 @@
    "stars": 4,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "funpaylitebot-free",
+   "url": "https://github.com/metawka/funpaylitebot-free",
+   "text": "Бесплатное расширение FunPay Lite Bot с полным функционалом PREMIUM версии тарифа с открытым исходным кодом.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": [
+    "fp",
+    "free",
+    "funpay",
+    "funpaylitebot"
+   ]
   },
   {
    "name": "Win-Activity-Tracker",
@@ -278,17 +292,16 @@
    ]
   },
   {
-   "name": "funpaylitebot-free",
-   "url": "https://github.com/metawka/funpaylitebot-free",
-   "text": "Бесплатное расширение FunPay Lite Bot с полным функционалом PREMIUM версии тарифа с открытым исходным кодом.",
-   "fork": false,
-   "stars": 2,
-   "language": "JavaScript",
+   "name": "SuperDictate-win",
+   "url": "https://github.com/metawka/SuperDictate-win",
+   "text": "Fast, private, local dictation for Windows.",
+   "fork": true,
+   "stars": 3,
+   "language": "Python",
    "topics": [
-    "fp",
-    "free",
-    "funpay",
-    "funpaylitebot"
+    "dictation",
+    "speech-to-text",
+    "windows"
    ]
   },
   {
@@ -304,19 +317,6 @@
     "rust",
     "windows",
     "yandex-music"
-   ]
-  },
-  {
-   "name": "SuperDictate-win",
-   "url": "https://github.com/metawka/SuperDictate-win",
-   "text": "Fast, private, local dictation for Windows.",
-   "fork": true,
-   "stars": 2,
-   "language": "Python",
-   "topics": [
-    "dictation",
-    "speech-to-text",
-    "windows"
    ]
   },
   {
