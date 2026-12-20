@@ -1,6 +1,6 @@
 {
- "key": "55f4d7ca",
- "stars": 339,
+ "key": "b6138dcf",
+ "stars": 341,
  "contributions": 1123,
  "repos": 11,
  "followers": 60,
@@ -133,7 +133,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизации, Material Design 3, совместимой системой плагинов, функциями AyuGram и многими другими функциями.",
    "fork": false,
-   "stars": 132,
+   "stars": 134,
    "language": "C++",
    "topics": [
     "telegram",
@@ -182,7 +182,7 @@
    "url": "https://github.com/metawka/exDesktop",
    "text": "exDesktop – Модифицированный кросс-платформенный клиент Telegram Desktop с расширенными возможностями кастомизации, Material Design 3, совместимой системой плагинов, функциями AyuGram и многими другими функциями.",
    "fork": false,
-   "stars": 132,
+   "stars": 134,
    "language": "C++",
    "topics": [
     "telegram",
