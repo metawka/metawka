@@ -1,5 +1,5 @@
 {
- "key": "dabe0cec",
+ "key": "b7f4a6ad",
  "stars": 344,
  "contributions": 1124,
  "repos": 11,
@@ -118,9 +118,13 @@
    {
     "c": 1,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
